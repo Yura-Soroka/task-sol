@@ -1,0 +1,21 @@
+select {
+  margin-bottom: 120px;
+}
+
+.tbl {
+  background-color: aquamarine;
+  color: rgb(101, 129, 221);
+  padding: 10px;
+}
+th {
+  cursor: pointer;
+  font-size: 16px;
+}
+
+tbody tr{
+  text-align: center;
+  background: #000;
+}
+tbody tr td{
+  padding: 10px;
+}
